@@ -4,6 +4,32 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+
+    <PackageId>Amiasea.Tannin.Endpoint.Core</PackageId>
+    <Title>Amiasea Tannin Endpoint Core</Title>
+    <Description>Amiasea Tannin Endpoint Core</Description>
+    <Authors>Amiasea</Authors>
+    <Company>Amiasea</Company>
+    <Product>Amiasea Tannin</Product>
+    <Copyright>Copyright © Amiasea</Copyright>
+    <PackageTags>amiasea;tannin</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/amiasea-enterprise-orchard/endpoint-core</RepositoryUrl>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HotChocolate.AspNetCore" Version="16.7.7" />
+    <PackageReference Include="HotChocolate.AspNetCore.CommandLine" Version="16.7.7" />
+    <PackageReference Include="WolverineFx" Version="6.64.2" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
+    <ProjectReference Include="..\..\..\..\operation\core\src\Amiasea.Tannin.Operation.Core\Amiasea.Tannin.Operation.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <PackageReference Include="Amiasea.Tannin.Operation.Core" Version="1.0.2" />
+  </ItemGroup>
 
 </Project>
