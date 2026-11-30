@@ -26,10 +26,12 @@
 
   <ItemGroup Condition="'$(Configuration)' == 'Debug'">
     <ProjectReference Include="..\..\..\..\operation\core\src\Amiasea.Tannin.Operation.Core\Amiasea.Tannin.Operation.Core.csproj" />
+    <ProjectReference Include="..\..\..\..\contract\common\Amiasea.Tannin.Contract.Common\Amiasea.Tannin.Contract.Common.csproj" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(Configuration)' == 'Release'">
-    <PackageReference Include="Amiasea.Tannin.Operation.Core" Version="1.0.3" />
+    <PackageReference Include="Amiasea.Tannin.Operation.Core" Version="1.0.5" />
+    <PackageReference Include="Amiasea.Tannin.Contract.Common" Version="1.0.7" />
   </ItemGroup>
 
 </Project>
